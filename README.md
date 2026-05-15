@@ -1,34 +1,37 @@
-# Privacy Policy
+# Privacy Policy for Tick Hub
 
 Last updated: May 15, 2026
 
-Annafy is an internal communication application designed for customers and staff using the Annafy nail salon management system.
+This Privacy Policy applies to the Annafy Chat mobile application published by TH Hoang on Google Play.
 
-This app may collect and store limited user information necessary for app functionality, including:
+Tick Hub is an internal communication application designed for customers and staff using the Annafy nail salon management system.
+
+The app may collect and process limited information necessary for application functionality, including:
 
 * User account information
-* Device notification tokens
+* Push notification tokens
 * Chat messages
-* Call-related information required for communication features
-* Basic diagnostic or crash data
+* Call-related connection information
 
-The information collected is used only for:
+This information is used only for:
 
 * User authentication
-* Sending notifications
+* Delivering notifications
 * Providing chat and calling features
-* Improving app stability and performance
+* Maintaining application performance and stability
 
-Annafy does not sell personal information to third parties.
+Tick Hub does not sell user data to third parties.
 
-Some services used by the app, such as Firebase by Google, may process technical data required for notifications, authentication, or app functionality.
+The app may use third-party services such as Firebase by Google for authentication, cloud messaging, database and app functionality.
 
-Users are responsible for keeping their account credentials secure.
+Users are responsible for protecting their account credentials and device access.
 
-The app is intended for internal business communication and customer support purposes related to Annafy services.
+Developer Information
 
-If you have questions regarding this Privacy Policy, please contact:
+Developer Name: TH Hoang
+Application Name: Tick Hub
+Package Name: com.annafy.tickhub
 
 Email: [nagelstudio.manager@gmail.com](mailto:nagelstudio.manager@gmail.com)
 
-By using the app, you agree to this Privacy Policy.
+By using Tick Hub, users agree to this Privacy Policy.
